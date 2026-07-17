@@ -46,6 +46,16 @@ No API key or BeachFinder account is required for public read-only search.
 
 Public directory availability depends on each assistant's review process and region.
 
+## Connect in Cline
+
+1. Open **MCP Servers** in Cline, then select **Remote Servers**.
+2. Use `BeachFinder` as the server name.
+3. Enter `https://getbeachfinder.com/mcp` as the server URL.
+4. Choose **Streamable HTTP** and add the server.
+5. Confirm that the BeachFinder tools appear, then try: `Find three calm swimming spots near Nice and link each BeachFinder page.`
+
+No header, API key, local process or environment variable is required. For agent-led setup, use [llms-install.md](llms-install.md).
+
 ## What the assistant receives
 
 Results are compact and designed for useful recommendations:

@@ -9,7 +9,8 @@
 - Category: `Travel`, `Local discovery`, `Weather`, `Outdoor recreation`
 - MCP URL: `https://getbeachfinder.com/mcp`
 - Website: `https://getbeachfinder.com/ai-search`
-- Logo: `https://getbeachfinder.com/logo.png` (PNG, 512 x 512)
+- Cline logo: `https://raw.githubusercontent.com/troulin-a11y/BeachFinder-mcp/main/assets/beachfinder-logo-400.png` (PNG, 400 x 400)
+- General logo: `https://getbeachfinder.com/logo.png` (PNG, 512 x 512)
 - Privacy: `https://getbeachfinder.com/privacy.html`
 - Terms: `https://getbeachfinder.com/terms.html`
 - Support: `https://getbeachfinder.com/support`
