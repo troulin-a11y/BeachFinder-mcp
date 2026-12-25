@@ -1,5 +1,7 @@
 # BeachFinder MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-troulin-a11y-beachfinder-mcp-4f0f0a9b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-troulin-a11y-beachfinder-mcp-4f0f0a9b)
+
 ![BeachFinder app icon](assets/beachfinder-logo-512.png)
 
 **Turn "Where should I swim today?" into a source-backed answer.**
